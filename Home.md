@@ -16,3 +16,11 @@ In terms of visualization, I tried to relate the harms of light pollution to wha
 Because I am not good at coding, I started from photoshop. I hope it is a webpage including the visualization, the article, pictures and some links to useful resources, so I designed the whole webpage in PS, then I used very basic HTML and CSS technique to code the webpage. I wanted to add some interactive effects to the front page, like what I imagined, if I click the lamp at the top right, I can turn it on or off. But I am bad at JS, so I asked one of my classmates to teach me how to do it in a simple way. I think it's successful, so, when you click the white lamp, you can turn it on or off, when it's on, the dark figure of human is illuminated, and shadow appears, so you can read the messages in the shadow and find more details which don't show up when the lamp is off. (please try it)
  
 Page link: [The Dark Side of Lighting](https://langqin0301.github.io/Final-project/)
+
+## Resources
+
+* [The Dark Side](https://www.newyorker.com/magazine/2007/08/20/the-dark-side-2)
+* [International Dark-sky Association](http://www.darksky.org)
+* [Globe at Night](https://www.globeatnight.org)
+* [Skyglow](https://skyglowproject.com/#new-page)
+* [Air Pollution](https://relevantlighting.wordpress.com/2017/10/10/light-pollution/)
